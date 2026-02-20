@@ -1,0 +1,17 @@
+# Python Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.idea/
+.vscode/
+
+# Local model weights (if you put them in this folder later)
+*.safetensors
+*.bin
